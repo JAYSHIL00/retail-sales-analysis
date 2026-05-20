@@ -10,7 +10,6 @@ The project focuses on basic business analysis and data visualization techniques
 ## Tools & Technologies Used
 - Python
 - Pandas
-- Matplotlib
 - Excel
 - Pivot Tables
 
